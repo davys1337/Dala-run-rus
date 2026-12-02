@@ -1,0 +1,1352 @@
+[
+  {
+    "question": "Какая запись сообщает браузеру, что кодировка HTML-документа — UTF-8?",
+    "correctAnswer": "<meta charset=\"utf-8\">",
+    "distractors": [
+      "<html encoding=\"utf-8\">",
+      "<charset>utf-8</charset>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какая пара тегов обозначает раздел с видимым содержимым документа?",
+    "correctAnswer": "<body>...</body>",
+    "distractors": [
+      "<meta>...</meta>",
+      "<head>...</head>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "В каком теге задаётся название, отображаемое на вкладке страницы?",
+    "correctAnswer": "<title>",
+    "distractors": [
+      "<header>",
+      "<h1>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какое утверждение точно описывает HTML-элемент?",
+    "correctAnswer": "Открывающий тег, содержимое и, при необходимости, закрывающий тег",
+    "distractors": [
+      "CSS-селектор и значение свойства",
+      "Только открывающий тег в угловых скобках"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой тег относится к одиночным тегам?",
+    "correctAnswer": "<br>",
+    "distractors": [
+      "<title>",
+      "<strong>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой семантический тег подходит для выделения важного фрагмента текста?",
+    "correctAnswer": "<strong>",
+    "distractors": [
+      "<font>",
+      "<b>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Если «Введение» — главный заголовок, а «Цель» — подзаголовок, какая иерархия правильная?",
+    "correctAnswer": "<h1>Введение</h1><h2>Цель</h2>",
+    "distractors": [
+      "<p>Введение</p><h1>Цель</h1>",
+      "<h3>Введение</h3><h2>Цель</h2>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой тег переносит текст на новую строку, не создавая новый абзац?",
+    "correctAnswer": "<br>",
+    "distractors": [
+      "<hr>",
+      "<p>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой тег семантически подходит для раздела содержимого с собственным заголовком?",
+    "correctAnswer": "<section>",
+    "distractors": [
+      "<span>",
+      "<sup>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой элемент HTML5 предназначен для группировки навигационных ссылок?",
+    "correctAnswer": "<nav>",
+    "distractors": [
+      "<main>",
+      "<aside>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой семантический контейнер предназначен для основного содержимого страницы?",
+    "correctAnswer": "<main>",
+    "distractors": [
+      "<div>",
+      "<article>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой элемент подходит для самостоятельной статьи, которую можно распространять отдельно?",
+    "correctAnswer": "<article>",
+    "distractors": [
+      "<nav>",
+      "<br>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой контейнер выбрать, если пункты списка должны быть пронумерованы по порядку?",
+    "correctAnswer": "<ol>",
+    "distractors": [
+      "<ul>",
+      "<dl>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой тег обозначает отдельный пункт списка?",
+    "correctAnswer": "<li>",
+    "distractors": [
+      "<row>",
+      "<item>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой основной атрибут нужен, чтобы ссылка вела на другую страницу?",
+    "correctAnswer": "href",
+    "distractors": [
+      "rel",
+      "src"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какую запись выбрать, чтобы при нажатии на изображение открывался файл report.html?",
+    "correctAnswer": "<a href=\"report.html\"><img src=\"chart.png\" alt=\"Есеп диаграммасы\"></a>",
+    "distractors": [
+      "<a src=\"report.html\"><img href=\"chart.png\"></a>",
+      "<link href=\"report.html\"><img src=\"chart.png\"></link>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой атрибут содержит описание изображения для случая, когда оно не загрузилось, и для программ чтения с экрана?",
+    "correctAnswer": "alt",
+    "distractors": [
+      "name",
+      "longdesc"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Страница и папка images находятся на одном уровне. Какой относительный путь к изображению правильный?",
+    "correctAnswer": "src=\"images/photo.jpg\"",
+    "distractors": [
+      "href=\"images/photo.jpg\"",
+      "src=\"../images/photo.jpg\""
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой путь указывает на файл banner.png в папке уровнем выше текущей?",
+    "correctAnswer": "src=\"../banner.png\"",
+    "distractors": [
+      "src=\"/banner.png\"",
+      "src=\"./banner.png\""
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какая последовательность тегов создаёт строку таблицы с ячейками данных?",
+    "correctAnswer": "<tr><td>...</td></tr>",
+    "distractors": [
+      "<td><tr>...</tr></td>",
+      "<table><th>...</th></table>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Что используют для семантического обозначения заголовка столбца таблицы?",
+    "correctAnswer": "<th>",
+    "distractors": [
+      "<theadcell>",
+      "<td>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Одна ячейка должна занимать два столбца. Какой атрибут правильный?",
+    "correctAnswer": "colspan=\"2\"",
+    "distractors": [
+      "span=\"2\"",
+      "rowspan=\"2\""
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Ячейка должна занимать две строки вместе со строкой «Информация». Какой атрибут использовать?",
+    "correctAnswer": "rowspan=\"2\"",
+    "distractors": [
+      "height=\"2\"",
+      "rows=\"2\""
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой тег предназначен для подписи таблицы?",
+    "correctAnswer": "<caption>",
+    "distractors": [
+      "<summary>",
+      "<legend>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой атрибут нужен, чтобы при отправке формы сохранялось имя текстового поля?",
+    "correctAnswer": "name",
+    "distractors": [
+      "placeholder",
+      "class"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой тип input подходит для ввода однострочного текста?",
+    "correctAnswer": "type=\"text\"",
+    "distractors": [
+      "type=\"submit\"",
+      "type=\"radio\""
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Нужно выбрать только один ответ из группы. Какое условие важно для radio-кнопок?",
+    "correctAnswer": "Задать всем одинаковое значение name",
+    "distractors": [
+      "Задать каждому одинаковый id",
+      "Добавить checked всем кнопкам"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой тип input позволяет одновременно выбрать несколько независимых пунктов?",
+    "correctAnswer": "checkbox",
+    "distractors": [
+      "radio",
+      "password"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой input скрывает вводимый пароль символами?",
+    "correctAnswer": "type=\"password\"",
+    "distractors": [
+      "type=\"text\"",
+      "type=\"secret\""
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой тег связывает название поля с самим полем ввода?",
+    "correctAnswer": "<label>",
+    "distractors": [
+      "<title>",
+      "<legend>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой элемент использовать для многостренного ввода отзыва в форме?",
+    "correctAnswer": "<textarea>",
+    "distractors": [
+      "<text>",
+      "<paragraph>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какая пара элементов предназначена для создания списка выбора и его вариантов?",
+    "correctAnswer": "<select> и <option>",
+    "distractors": [
+      "<datalist> и <choice>",
+      "<list> и <li>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какую задачу выполняет кнопка Submit?",
+    "correctAnswer": "Пытается отправить данные формы",
+    "distractors": [
+      "Скрывает все поля",
+      "Открывает новое текстовое поле"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Каким атрибутом указывается адрес, на который отправляются данные формы?",
+    "correctAnswer": "action",
+    "distractors": [
+      "target",
+      "method"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой метод подходит для отправки данных входа без добавления их в URL?",
+    "correctAnswer": "POST",
+    "distractors": [
+      "GET",
+      "LINK"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "В каком разделе документа размещают встроенные стили?",
+    "correctAnswer": "<style> внутри <head>",
+    "distractors": [
+      "<html> басында",
+      "<body>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Как правильно подключить внешний файл style.css?",
+    "correctAnswer": "<link rel=\"stylesheet\" href=\"style.css\">",
+    "distractors": [
+      "<style src=\"style.css\">",
+      "<css file=\"style.css\">"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой синтаксис у HTML-комментария?",
+    "correctAnswer": "<!-- комментарий -->",
+    "distractors": [
+      "// комментарий",
+      "<comment>комментарий</comment>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Как записать символ <, чтобы он отображался как текст, а не воспринимался как HTML-тег?",
+    "correctAnswer": "&lt;",
+    "distractors": [
+      "&amp;",
+      "&gt;"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какая HTML-сущность предназначена для безопасного отображения символа &?",
+    "correctAnswer": "&amp;",
+    "distractors": [
+      "&nbsp;",
+      "&lt;"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Нужно сохранить последовательность пробелов в HTML-тексте. Какой способ подходит?",
+    "correctAnswer": "Заменить каждый пробел на &nbsp;",
+    "distractors": [
+      "Поставить <br> вместо пробела",
+      "Записать текст внутри <title>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Как подключить несколько CSS-файлов в одном HTML-документе, не дублируя правила?",
+    "correctAnswer": "Добавить несколько <link rel=\"stylesheet\"> в раздел <head>",
+    "distractors": [
+      "Записать CSS-код внутри <title>",
+      "Повторить тег <meta> дважды"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какие расширения обычно используются для HTML-файлов?",
+    "correctAnswer": ".html и .htm",
+    "distractors": [
+      ".css и .js",
+      ".web и .page"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какое значение атрибута открывает внешнюю ссылку в новой вкладке?",
+    "correctAnswer": "target=\"_blank\"",
+    "distractors": [
+      "window=\"new\"",
+      "href=\"_blank\""
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Как создать ссылку на элемент страницы с id=\"contact\"?",
+    "correctAnswer": "href=\"#contact\"",
+    "distractors": [
+      "target=\"contact\"",
+      "href=\"contact\""
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Значение какого атрибута должно быть уникальным в документе, чтобы обращаться к элементу из стилей или скрипта?",
+    "correctAnswer": "id",
+    "distractors": [
+      "class",
+      "title"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какой атрибут подходит для присвоения общего группового имени нескольким элементам?",
+    "correctAnswer": "class",
+    "distractors": [
+      "src",
+      "id"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Как сохранить пропорции изображения при уменьшении его ширины?",
+    "correctAnswer": "Задать только один размер, сохранив второй автоматически",
+    "distractors": [
+      "Изменить ширину и высоту в разных пропорциях",
+      "Переместить изображение внутрь <table>"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Что означает указание width=\"240\" и height=\"120\" для изображения?",
+    "correctAnswer": "Размер отображения: ширина 240 и высота 120 пикселей",
+    "distractors": [
+      "Повторить изображение 240 раз",
+      "Только изменить порядок атрибутов"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Как правильно предоставить несколько аудиоформатов на случай, если браузер не поддерживает один из них?",
+    "correctAnswer": "Указать несколько <source> внутри одного <audio>",
+    "distractors": [
+      "Поместить аудиофайлы внутрь одного <img>",
+      "Открыть отдельный <body> для каждого файла"
+    ],
+    "topic": "HTML"
+  },
+  {
+    "question": "Какова основная синтаксическая структура CSS-правила?",
+    "correctAnswer": "селектор { свойство: значение; }",
+    "distractors": [
+      "селектор [значение] свойство",
+      "<селектор> = свойство(значение)"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какой знак ставится между свойством и значением в CSS-правиле?",
+    "correctAnswer": "Двоеточие",
+    "distractors": [
+      "Точка с запятой",
+      "Обязательно знак равенства"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Как обычно разделяют две декларации внутри одного блока?",
+    "correctAnswer": "Точка с запятой",
+    "distractors": [
+      "Косая черта",
+      "Двоеточие"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какой селектор задаёт синий цвет текста всем элементам <p>?",
+    "correctAnswer": "p { color: blue; }",
+    "distractors": [
+      "#p { color: blue; }",
+      "*p { color: blue; }"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какой CSS-селектор выбирает элемент с id=\"menu\"?",
+    "correctAnswer": "#menu",
+    "distractors": [
+      ".menu",
+      "menu"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какой селектор выбирает элементы с class=\"note\"?",
+    "correctAnswer": ".note",
+    "distractors": [
+      "#note",
+      "note"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Как правильно применить один стиль к двум селекторам?",
+    "correctAnswer": "h1, p { color: red; }",
+    "distractors": [
+      "h1:p { color: red; }",
+      "h1 + p { color: red; }"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какой селектор выбирает все элементы <a> внутри <div>?",
+    "correctAnswer": "div a",
+    "distractors": [
+      "div.a",
+      "div, a"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какой селектор выбирает только элементы p, являющиеся непосредственными потомками div?",
+    "correctAnswer": "div > p",
+    "distractors": [
+      "div ~ p",
+      "div p"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какой псевдокласс выбирает ссылку при наведении указателя?",
+    "correctAnswer": ":hover",
+    "distractors": [
+      "::before",
+      ".hover"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какой селектор задаёт рамку текстовому полю, получившему фокус?",
+    "correctAnswer": "input:focus",
+    "distractors": [
+      "#input:active-focus",
+      "input::focus"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Что выбирает селектор a[href]?",
+    "correctAnswer": "Элементы a, у которых есть атрибут href",
+    "distractors": [
+      "Текст всех ссылок",
+      "Только элемент с id=\"href\""
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Выберите только элементы input со значением type=\"text\".",
+    "correctAnswer": "input[type=\"text\"]",
+    "distractors": [
+      "input: text",
+      "#input[type=text]"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какая декларация задаёт красный цвет текста заголовка h2?",
+    "correctAnswer": "color: red;",
+    "distractors": [
+      "foreground: red;",
+      "text-color: red;"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какое CSS-свойство задаёт размер текста?",
+    "correctAnswer": "font-size",
+    "distractors": [
+      "size",
+      "text-size"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какое значение делает текст жирным?",
+    "correctAnswer": "font-weight: bold;",
+    "distractors": [
+      "font: thick;",
+      "font-style: bold;"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какое свойство задаёт наклон начертания шрифта?",
+    "correctAnswer": "font-style",
+    "distractors": [
+      "font-weight",
+      "text-decoration"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какая декларация убирает подчёркивание у ссылки?",
+    "correctAnswer": "text-decoration: none;",
+    "distractors": [
+      "font-style: none;",
+      "underline: false;"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какое свойство выравнивает текст абзаца по центру?",
+    "correctAnswer": "text-align: center;",
+    "distractors": [
+      "vertical-align: center;",
+      "position: center;"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какое CSS-свойство задаёт высоту строки?",
+    "correctAnswer": "line-height",
+    "distractors": [
+      "text-spacing",
+      "font-height"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какая декларация преобразует буквы текста в верхний регистр?",
+    "correctAnswer": "text-transform: uppercase;",
+    "distractors": [
+      "text-case: upper;",
+      "font-transform: uppercase;"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какая декларация задаёт синий цвет фона элемента?",
+    "correctAnswer": "background-color: blue;",
+    "distractors": [
+      "fill-color: blue;",
+      "background-image: blue;"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "В каком варианте правильно указаны свойство и значение для добавления фонового изображения?",
+    "correctAnswer": "background-image: url(\"bg.png\");",
+    "distractors": [
+      "src: \"bg.png\";",
+      "image: url(\"bg.png\");"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какое свойство позволяет показать фоновое изображение внутри контейнера только один раз?",
+    "correctAnswer": "background-repeat: no-repeat;",
+    "distractors": [
+      "image-repeat: 0;",
+      "background-size: single;"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какое значение обычно используют, чтобы фоновое изображение заполнило контейнер и при необходимости обрезалось?",
+    "correctAnswer": "background-size: cover;",
+    "distractors": [
+      "object-fit: cover;",
+      "background-fit: stretch;"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какое свойство задаёт цвет границы элемента?",
+    "correctAnswer": "border-color",
+    "distractors": [
+      "edge-color",
+      "frame-color"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какое значение задаёт сплошную синюю границу толщиной 2px?",
+    "correctAnswer": "border: 2px solid blue;",
+    "distractors": [
+      "outline: 2px blue solid;",
+      "border: solid blue 2;"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какое свойство изменяет ширину только нижней границы?",
+    "correctAnswer": "border-bottom-width",
+    "distractors": [
+      "border: bottom 2px",
+      "border-width-bottom"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какая декларация задаёт внешнее пространство за границей элемента?",
+    "correctAnswer": "margin: 12px;",
+    "distractors": [
+      "border-spacing: 12px;",
+      "padding: 12px;"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какое свойство увеличивает внутренний отступ между содержимым и границей?",
+    "correctAnswer": "padding",
+    "distractors": [
+      "gap-outside",
+      "outline-offset"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Ширина элемента — 200px, padding — 20px, border — 2px. Какова полная внешняя ширина при модели content-box по умолчанию?",
+    "correctAnswer": "244px",
+    "distractors": [
+      "240px",
+      "220px"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Что означает width: 200px при box-sizing: border-box?",
+    "correctAnswer": "Ограничивает общую ширину блока с padding и border значением 200px",
+    "distractors": [
+      "Задаёт 200px только для ширины содержимого",
+      "Задаёт высоту 200px"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какой селектор выбирает элементы <em> внутри всех элементов <p>?",
+    "correctAnswer": "p em",
+    "distractors": [
+      "p.em",
+      "p > em"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "В каком случае применяется правило .card:hover?",
+    "correctAnswer": "Когда указатель находится над элементом с class=\"card\"",
+    "distractors": [
+      "Всегда для всех тегов card",
+      "Только когда элемент с class=\"card\" получает фокус"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какой элемент используется для подключения внешнего CSS-файла к HTML?",
+    "correctAnswer": "<link rel=\"stylesheet\" href=\"main.css\">",
+    "distractors": [
+      "<script src=\"main.css\">",
+      "<style src=\"main.css\">"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "С помощью какого атрибута можно задать CSS-стиль непосредственно одному элементу?",
+    "correctAnswer": "style",
+    "distractors": [
+      "id",
+      "class"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Как называется CSS, записанный в блоке <style> документа?",
+    "correctAnswer": "Внутренняя таблица стилей",
+    "distractors": [
+      "Стили браузера (пользовательского агента)",
+      "Внешняя таблица стилей"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Как удобнее всего управлять общим дизайном двух отдельных HTML-страниц из одного места?",
+    "correctAnswer": "Подключить к обеим страницам один внешний CSS-файл",
+    "distractors": [
+      "Добавить CSS в alt-текст каждого изображения",
+      "Добавить отдельный атрибут style каждому тегу"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "К элементу применяются .notice {color: green} и #msg {color: red}; у элемента class=\"notice\" и id=\"msg\". Какой цвет победит?",
+    "correctAnswer": "Красный, поскольку селектор id имеет более высокую специфичность",
+    "distractors": [
+      "Они смешиваются, и получается жёлтый",
+      "Зелёный, поскольку class сильнее id"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Если два правила с одинаковой специфичностью подходят элементу, какое обычно имеет приоритет?",
+    "correctAnswer": "Правило, записанное позже",
+    "distractors": [
+      "Первое правило",
+      "Не применяется ни одно из них"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "В чём синтаксическая ошибка правила p { color red; }?",
+    "correctAnswer": "Между свойством и значением нет двоеточия",
+    "distractors": [
+      "Свойство color должно содержать число",
+      "Внутри фигурных скобок нельзя писать текст"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какая проблема может возникнуть, если пропустить закрывающую фигурную скобку CSS-правила?",
+    "correctAnswer": "Браузер может неправильно разобрать блок правила, что повлияет на последующие стили",
+    "distractors": [
+      "HTML-документ автоматически удалится",
+      "Имена файлов изображений изменятся"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какое утверждение верно о точке с запятой после последней декларации CSS-блока?",
+    "correctAnswer": "Соответствует синтаксису CSS и помогает не путать декларации",
+    "distractors": [
+      "Она определяет значение свойства",
+      "Если её написать, браузер проигнорирует правило"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Фоновое изображение повторяется и создаёт узор. Какое исправление напрямую остановит повторение?",
+    "correctAnswer": "background-repeat: no-repeat;",
+    "distractors": [
+      "repeat: 1;",
+      "background-color: none;"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какой сокращённый вариант задаёт одинаковый внутренний отступ со всех четырёх сторон элемента?",
+    "correctAnswer": "padding: 10px;",
+    "distractors": [
+      "margin: inside 10px;",
+      "border: 10px;"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Если записано margin: 5px 12px, как распределяются два значения?",
+    "correctAnswer": "Сверху и снизу 5px, слева и справа 12px",
+    "distractors": [
+      "Со всех сторон 5px и дополнительно 12px справа",
+      "Только слева и справа по 5px"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какой элемент выбирает селектор #banner?",
+    "correctAnswer": "Элемент с id=\"banner\"",
+    "distractors": [
+      "Тег banner",
+      "Все элементы с class=\"banner\""
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Чем отличаются селекторы .menu a и .menu > a?",
+    "correctAnswer": "Первый выбирает любую вложенную ссылку, второй — только непосредственного потомка",
+    "distractors": [
+      "Оба выбирают только первую ссылку",
+      "Первый выбирает id, второй — class"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какой элемент обозначает псевдокласс :first-child?",
+    "correctAnswer": "Элемент, который является первым потомком родителя",
+    "distractors": [
+      "Последний элемент соответствующего типа у родителя",
+      "Первый тег документа"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какой псевдокласс выбирает ссылку, которую пользователь уже посещал?",
+    "correctAnswer": ":visited",
+    "distractors": [
+      ":opened",
+      ":read"
+    ],
+    "topic": "CSS"
+  },
+  {
+    "question": "Какую основную возможность JavaScript добавляет веб-странице?",
+    "correctAnswer": "Интерактивность, реагирующая на действия пользователя",
+    "distractors": [
+      "Скрытие HTML-тегов в браузере",
+      "Автоматическое сжатие файлов изображений"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Что такое скрипт?",
+    "correctAnswer": "Инструкции программы, выполняемые при загрузке документа или позже",
+    "distractors": [
+      "Изображение, хранящее только цвет веб-страницы",
+      "HTML-тег, очищающий историю браузера"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Какое утверждение о парадигмах JavaScript верно?",
+    "correctAnswer": "Поддерживает императивный, функциональный и объектно-ориентированный подходы",
+    "distractors": [
+      "Допускает только функциональный подход",
+      "Только язык табличной разметки"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Из чего обычно состоит объект JavaScript?",
+    "correctAnswer": "Из свойств и методов",
+    "distractors": [
+      "Только из HTML-тегов",
+      "Только из значений цветов и шрифтов"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Что означает динамическая типизация?",
+    "correctAnswer": "Тип переменной может определяться по её значению во время выполнения",
+    "distractors": [
+      "Для каждой переменной обязательно заранее указывать неизменяемый тип",
+      "Запрещает повторно использовать переменную со значением"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "К чему может приводить слабая типизация?",
+    "correctAnswer": "Значения разных типов могут автоматически преобразовываться в некоторых операциях",
+    "distractors": [
+      "Типы никогда не преобразуются",
+      "Все объекты удаляются"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Какова цель автоматического управления памятью?",
+    "correctAnswer": "Освобождение памяти, выделенной объектам, которые больше не используются",
+    "distractors": [
+      "Требует вручную удалять каждую переменную",
+      "Автоматически преобразовывать код в HTML"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Что означает прототипное программирование?",
+    "correctAnswer": "Объекты могут наследовать свойства и поведение других объектов",
+    "distractors": [
+      "Каждый объект создаётся только из класса",
+      "Объект не может содержать методы"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Что такое функции первого класса?",
+    "correctAnswer": "Функцию можно присвоить переменной, передать как аргумент или вернуть",
+    "distractors": [
+      "Имя функции обязательно должно начинаться с заглавной буквы",
+      "Функция выполняется только один раз"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Как обычно выполняется JavaScript-код в браузере?",
+    "correctAnswer": "Движок JavaScript в браузере анализирует и выполняет код",
+    "distractors": [
+      "HTML-сервер преобразует код в изображение",
+      "CSS-интерпретатор выполняет код"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Кто создал первую версию языка JavaScript?",
+    "correctAnswer": "Брендан Айк",
+    "distractors": [
+      "Тим Бернерс-Ли",
+      "Деннис Ритчи"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Где выполняется JavaScript на стороне клиента?",
+    "correctAnswer": "В браузере пользователя",
+    "distractors": [
+      "Только на сервере базы данных",
+      "Только на маршрутизаторе"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Правильно сопоставьте роли HTML, CSS и JavaScript.",
+    "correctAnswer": "HTML задаёт структуру, CSS — внешний вид, JavaScript — поведение и логику",
+    "distractors": [
+      "HTML отвечает за поведение, CSS — за базу данных, JavaScript — за формат изображений",
+      "Все три только меняют цвет текста"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Как выглядит скрипт, встроенный в HTML?",
+    "correctAnswer": "Записать код между открывающим и закрывающим тегами script",
+    "distractors": [
+      "Поместить код в атрибут alt тега img",
+      "Указать код в качестве значения цвета CSS"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Для чего нужен атрибут src тега script?",
+    "correctAnswer": "Указать адрес внешнего JavaScript-файла",
+    "distractors": [
+      "Указать размер шрифта в браузере",
+      "Указать возвращаемое функцией значение"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Какое утверждение об атрибуте type тега script верно для современного HTML?",
+    "correctAnswer": "Для обычного JavaScript его обычно не обязательно указывать",
+    "distractors": [
+      "Он всегда загружает версию JavaScript",
+      "Он обязательно используется вместо атрибута src"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "В чём разница между встроенным и внешним скриптом?",
+    "correctAnswer": "Встроенный код хранится в HTML, внешний — в отдельном файле .js",
+    "distractors": [
+      "Встроенный код хранится на сервере, внешний — только в изображении",
+      "Во встроенном скрипте не может быть функций"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Можно ли размещать скрипт в разделе head?",
+    "correctAnswer": "Да, но нужно учитывать время выполнения и доступность DOM",
+    "distractors": [
+      "Нет, JavaScript может находиться только в footer",
+      "Нет, script записывается только в CSS-файле"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Какой тег позволяет показать альтернативное сообщение, если браузер не поддерживает JavaScript?",
+    "correctAnswer": "<noscript>",
+    "distractors": [
+      "<nojs>",
+      "<fallback>"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Какова основная функция document.write()?",
+    "correctAnswer": "Записывает текст или HTML-содержимое в документ",
+    "distractors": [
+      "Загружает документ на сервер",
+      "Блокирует клавиатуру пользователя"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Чем document.writeln() отличается от document.write()?",
+    "correctAnswer": "Добавляет символ переноса строки после записанного содержимого",
+    "distractors": [
+      "Обязательно открывает диалоговое окно в браузере",
+      "Только вычисляет число"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Что делает alert()?",
+    "correctAnswer": "Показывает модальное окно с сообщением и ждёт действия пользователя",
+    "distractors": [
+      "Автоматически сохраняет введённый текст в переменную",
+      "Возвращает ответ true/false на вопрос с двумя вариантами"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Какое утверждение о функции prompt() верно?",
+    "correctAnswer": "Открывает окно ввода текста; результатом может быть строка или null",
+    "distractors": [
+      "Предлагает только OK/Cancel и всегда возвращает boolean",
+      "Только показывает предупреждение на экране и не возвращает значение"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Какое значение обычно возвращает функция confirm()?",
+    "correctAnswer": "Возвращает true при OK и false при Cancel",
+    "distractors": [
+      "Всегда возвращает введённую текстовую строку",
+      "Только значение null"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Когда срабатывает событие onload?",
+    "correctAnswer": "Когда загрузка документа или ресурса завершена",
+    "distractors": [
+      "Когда элемент дважды нажимают",
+      "Когда поле ввода теряет фокус"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Когда происходит событие onclick?",
+    "correctAnswer": "Когда нажимают на элемент",
+    "distractors": [
+      "Только когда указатель покидает элемент",
+      "До загрузки документа"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Чем отличаются события mousedown и mouseover?",
+    "correctAnswer": "mousedown происходит при нажатии кнопки мыши, mouseover — при наведении указателя на элемент",
+    "distractors": [
+      "Оба являются событиями клавиатуры",
+      "mousedown происходит при потере фокуса, mouseover — при отправке формы"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Что означают события focus и blur?",
+    "correctAnswer": "focus означает, что элемент получил фокус, blur — что элемент потерял фокус",
+    "distractors": [
+      "focus означает нажатие кнопки, blur — загрузку страницы",
+      "focus означает очистку формы, blur — её отправку"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Чем отличаются события keydown и keyup?",
+    "correctAnswer": "keydown происходит при нажатии клавиши, keyup — при её отпускании",
+    "distractors": [
+      "keydown происходит при отпускании клавиши, keyup — при её нажатии",
+      "Оба отслеживают только движение мыши"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Что означают события submit и reset формы?",
+    "correctAnswer": "submit — отправка формы, reset — возврат к исходным значениям",
+    "distractors": [
+      "submit — выделение текста, reset — движение мыши",
+      "submit — получение фокуса, reset — потеря фокуса"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "В чём важное отличие переменных let и const от var?",
+    "correctAnswer": "let и const ограничены блочной областью видимости; переменной const нельзя присвоить новое значение",
+    "distractors": [
+      "let и const хранят только текст",
+      "var используется только внутри функции"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Что проверяет оператор ===?",
+    "correctAnswer": "Строгое равенство значения и типа",
+    "distractors": [
+      "Только равенство значений, без учёта типа",
+      "Что оба значения одновременно пусты"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Как правильно надёжно проверить, является ли значение массивом?",
+    "correctAnswer": "Array.isArray(value)",
+    "distractors": [
+      "value.isArray()",
+      "typeof value === \"array\""
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Что делает метод push() с массивом?",
+    "correctAnswer": "Добавляет новый элемент в конец",
+    "distractors": [
+      "Удаляет первый элемент",
+      "Сортирует массив по алфавиту"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Какое свойство возвращает длину массива?",
+    "correctAnswer": "length",
+    "distractors": [
+      "size()",
+      "count"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Для чего используется addEventListener()?",
+    "correctAnswer": "Для добавления обработчика события к элементу",
+    "distractors": [
+      "Для загрузки HTML-файла на сервер",
+      "Для удаления CSS-правила"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Что возвращает document.querySelector(\".card\")?",
+    "correctAnswer": "Первый элемент, соответствующий селектору",
+    "distractors": [
+      "Массив всех подходящих элементов",
+      "Заголовок документа"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Для чего предназначено свойство textContent?",
+    "correctAnswer": "Для чтения или изменения текстового содержимого элемента",
+    "distractors": [
+      "Только для изменения CSS-класса элемента",
+      "Для изменения названия вкладки браузера"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Что обычно делает preventDefault() в событии формы?",
+    "correctAnswer": "Останавливает действие браузера по умолчанию",
+    "distractors": [
+      "Отключает все обработчики событий",
+      "Очищает все поля формы"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Как действует атрибут defer в теге script?",
+    "correctAnswer": "Скрипт выполняется после разбора HTML",
+    "distractors": [
+      "Скрипт повторяется каждую секунду",
+      "Загрузка внешнего файла запрещается"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Что означает значение null?",
+    "correctAnswer": "Что значение намеренно пустое",
+    "distractors": [
+      "Что переменная ещё не объявлена",
+      "Что значение обязательно равно нулю"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Что такое параметр функции?",
+    "correctAnswer": "Имя входного параметра, указанное в определении функции",
+    "distractors": [
+      "Текст, который функция выводит на экран",
+      "Оператор, останавливающий функцию"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Какая запись правильно показывает стрелочную функцию?",
+    "correctAnswer": "const add = (a, b) => a + b;",
+    "distractors": [
+      "function => add(a, b)",
+      "const add -> function(a, b)"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Какова задача оператора return?",
+    "correctAnswer": "Возвращает значение из функции и завершает её выполнение",
+    "distractors": [
+      "Переходит к следующей итерации цикла",
+      "Объявить переменную для всей страницы"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Каким символом ограничивается шаблонная строка (template literal)?",
+    "correctAnswer": "Обратной кавычкой (`)",
+    "distractors": [
+      "Только двойными кавычками",
+      "Круглыми скобками"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Каков результат Math.floor(4.9)?",
+    "correctAnswer": "4",
+    "distractors": [
+      "5",
+      "4.9"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Когда логический оператор && возвращает true?",
+    "correctAnswer": "Когда оба операнда истинны",
+    "distractors": [
+      "Когда хотя бы один операнд истинен",
+      "Когда оба операнда ложны"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Каково основное условие логического оператора ||?",
+    "correctAnswer": "Результат истинен, если хотя бы один операнд истинен",
+    "distractors": [
+      "Оба операнда обязательно должны быть истинными",
+      "Он только складывает числа"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Какое имя события часто используют, когда пользователь нажимает кнопку?",
+    "correctAnswer": "click",
+    "distractors": [
+      "hover",
+      "press"
+    ],
+    "topic": "JavaScript"
+  },
+  {
+    "question": "Какую задачу выполняет JSON.parse()?",
+    "correctAnswer": "Преобразует текст в формате JSON в значение JavaScript",
+    "distractors": [
+      "Преобразует JavaScript-код в HTML",
+      "Отображает объект на экране со стилями"
+    ],
+    "topic": "JavaScript"
+  }
+]

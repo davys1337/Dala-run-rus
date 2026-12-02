@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#b8e8ee">
+  <meta name="description" content="Дала Run — 3D-игра для подготовки по HTML, CSS и JavaScript.">
+  <title>Дала Run — Путь знаний</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }
+  </script>
+  <script type="module" src="./game.js"></script>
+</head>
+<body>
+  <main class="game-shell" aria-label="Игра Дала Run">
+    <canvas id="world" aria-label="Трёхмерный вид степи"></canvas>
+    <div class="sun-glow"></div>
+    <div class="vignette"></div>
+
+    <header id="hud" class="hud hidden" aria-live="polite">
+      <div class="hud-brand"><span class="brand-mark">Д</span><span>ДАЛА <b>RUN</b></span></div>
+      <div class="hud-stat"><span class="eyebrow">ОЧКИ</span><strong id="score">0</strong></div>
+      <div class="hud-stat topic-stat"><span class="eyebrow">ТЕМА</span><strong id="topic">HTML</strong></div>
+      <div class="mistakes" aria-label="Неправильные ответы"><span class="eyebrow">ОШИБКИ</span><div id="mistake-dots" class="dots"><i></i><i></i><i></i></div></div>
+      <button id="pause-button" class="icon-button" aria-label="Приостановить игру" title="Пауза (Esc)">Ⅱ</button>
+    </header>
+
+    <section id="question-hud" class="question-hud hidden" aria-live="polite">
+      <div class="question-meta"><span id="question-number">1 / 150</span><span id="question-category">HTML</span></div>
+      <h1 id="question-text"></h1>
+      <div class="time-track"><div id="time-fill"></div></div>
+      <p class="hint">Перейди на полосу с правильным ответом</p>
+    </section>
+
+    <section id="choice-strip" class="choice-strip hidden" aria-label="Полосы с вариантами ответа">
+      <article class="choice-card" data-lane="0"><span class="lane-label">ЛЕВАЯ ПОЛОСА</span><span class="choice-letter">1</span><p></p></article>
+      <article class="choice-card selected" data-lane="1"><span class="lane-label">СРЕДНЯЯ ПОЛОСА</span><span class="choice-letter">2</span><p></p></article>
+      <article class="choice-card" data-lane="2"><span class="lane-label">ПРАВАЯ ПОЛОСА</span><span class="choice-letter">3</span><p></p></article>
+    </section>
+    <div id="feedback" class="feedback hidden" role="status"></div>
+    <div id="mobile-controls" class="mobile-controls hidden" aria-label="Переключение полосы">
+      <button id="left-button" aria-label="Левая полоса">←</button>
+      <span>ВЫБЕРИ ПОЛОСУ</span>
+      <button id="right-button" aria-label="Правая полоса">→</button>
+    </div>
+
+    <section id="start-screen" class="overlay-card start-card">
+      <div class="sun-symbol">✳</div>
+      <p class="eyebrow">ЗАБЕГ, ПРОВЕРЯЮЩИЙ ТВОИ ЗНАНИЯ</p>
+      <h1>Дала Run</h1>
+      <p class="subtitle">Путь знаний</p>
+      <p class="intro">Беги по бескрайней степи и правильно отвечай на вопросы по HTML, CSS и JavaScript.</p>
+      <div class="start-facts"><span>150 вопросов</span><span>3 темы</span><span>3 ошибки — конец игры</span></div>
+      <button id="start-button" class="primary-button" disabled>Играть <span>→</span></button>
+      <button id="how-button" class="text-button">Как играть?</button>
+      <p id="best-start" class="best-line">Лучший результат: 0</p>
+      <p id="load-error" class="load-error hidden"></p>
+    </section>
+
+    <section id="how-screen" class="overlay-card compact-card hidden">
+      <span class="eyebrow">КРАТКАЯ ИНСТРУКЦИЯ</span>
+      <h2>Выбери полосу</h2>
+      <p>Каждый вариант ответа находится на своей полосе. Переключайся влево и вправо, чтобы выбрать правильный ответ.</p>
+      <div class="instruction-grid"><span>← / → или A / D</span><span>На телефоне — проведи пальцем</span><span>Правильный ответ — +100 очков</span><span>3 неправильных ответа — игра окончена</span></div>
+      <button id="back-how" class="primary-button">Понятно</button>
+    </section>
+
+    <section id="pause-screen" class="overlay-card compact-card hidden">
+      <span class="eyebrow">ПАУЗА</span><h2>Игра приостановлена</h2>
+      <p>Когда будешь готов, возвращайся к игре.</p>
+      <button id="resume-button" class="primary-button">Продолжить</button>
+      <button id="quit-button" class="text-button">Вернуться в меню</button>
+    </section>
+
+    <section id="result-screen" class="overlay-card compact-card hidden">
+      <span class="eyebrow">РЕЗУЛЬТАТ</span><h2 id="result-title">Отлично!</h2>
+      <p id="result-copy"></p>
+      <div class="result-score"><span>НАБРАННЫЕ ОЧКИ</span><strong id="final-score">0</strong></div>
+      <p id="best-result" class="best-line"></p>
+      <button id="restart-button" class="primary-button">Играть снова</button>
+      <button id="menu-button" class="text-button">Вернуться в меню</button>
+    </section>
+
+    <footer class="footer-note"><span>ВПЕРЁД К ЗНАНИЯМ</span><span>ОБУЧАЮЩАЯ ИГРА</span></footer>
+  </main>
+</body>
+</html>
